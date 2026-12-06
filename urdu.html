@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سہولت – روزمرہ خدمات کے لیے ایک ایپ</title>
+  <meta name="description" content="پلمبر اور ٹیوٹر سے لے کر ڈاکٹر اور بلوں کی ادائیگی تک — اپنے علاقے کے تصدیق شدہ ماہرین تلاش کریں اور منٹوں میں بک کریں۔">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- CSS-only state: theme (dark when checked) and mobile menu -->
+  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="ڈارک">
+  <input type="checkbox" id="menu-toggle">
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="navbar">
+    <nav class="container nav-inner" aria-label="Main">
+      <a href="#home" class="brand"><span class="brand-mark">س</span><span>سہولت<small>روزمرہ خدمات کے لیے ایک ایپ</small></span></a>
+      <label for="menu-toggle" class="menu-btn" aria-label="مینو">☰</label>
+      <ul class="nav-links"><li><a href="#home">ہوم</a></li><li><a href="#services">خدمات</a></li><li><a href="#providers">فراہم کنندگان</a></li><li><a href="#bookings">میری بکنگز</a></li></ul>
+      <div class="nav-actions">
+        <div class="lang-switch"><a class="en" href="index.html" aria-current="false">English</a><a class="ur" href="urdu.html" aria-current="true">اردو</a></div>
+        <label for="theme-toggle" class="theme-toggle">☀️ <span class="track"></span> 🌙</label>
+        <a href="#booking" class="btn btn-primary">سروس بک کریں</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="blob blob-1"></div><div class="blob blob-2"></div>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">روزمرہ خدمات کے لیے ایک ایپ</span>
+          <h1>آپ کی <span>روزمرہ ضروریات</span> کے لیے قابلِ اعتماد مدد۔</h1>
+          <p class="lead">پلمبر اور ٹیوٹر سے لے کر ڈاکٹر اور بلوں کی ادائیگی تک — اپنے علاقے کے تصدیق شدہ ماہرین تلاش کریں اور منٹوں میں بک کریں۔</p>
+          <form class="search" action="#providers" role="search">
+            <label for="q" class="sr-only">تلاش کریں</label>
+            <input id="q" type="search" placeholder="آپ کو کون سی سروس چاہیے؟ مثلاً الیکٹریشن">
+            <button class="btn btn-primary" type="submit">🔍 تلاش کریں</button>
+          </form>
+          <div class="trust">
+            <div><strong class="num-latin">+10k</strong><span>تصدیق شدہ ماہرین</span></div>
+            <div><strong class="num-latin">4.8★</strong><span>اوسط ریٹنگ</span></div>
+            <div><strong class="num-latin">+25</strong><span>شہروں میں دستیاب</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-card"><img src="assets/images/hero-professional.webp" alt="ٹول باکس کے ساتھ سہولت کا تصدیق شدہ ماہر" width="800" height="1000" fetchpriority="high"></div>
+          <div class="float-chip chip-1"><span class="dot"></span>تصدیق شدہ ماہر</div>
+          <div class="float-chip chip-2">✅ بکنگ کی تصدیق ہو گئی</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SERVICE CATEGORIES ========== -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">ہماری خدمات</span><h2>آپ کی ہر ضرورت، ایک ہی جگہ</h2><p>اپنے قریب قابلِ اعتماد ماہرین دیکھنے کے لیے کیٹیگری منتخب کریں۔</p></div>
+        <div class="grid-4">
+        <article class="card"><div class="icon ">🏠</div><h3>گھریلو خدمات</h3><p>پلمبنگ، بجلی کا کام، صفائی اور اے سی مرمت آپ کی دہلیز پر۔</p><a class="more" href="#providers">مزید دیکھیں ←</a></article>
+        <article class="card"><div class="icon blue">🩺</div><h3>صحت</h3><p>گھر پر ڈاکٹر، نرس اور لیب ٹیسٹ بک کریں۔</p><a class="more" href="#providers">مزید دیکھیں ←</a></article>
+        <article class="card"><div class="icon ">💡</div><h3>بل اور ٹاپ اپ</h3><p>بجلی، گیس اور انٹرنیٹ کے بل ادا کریں یا موبائل ری چارج کریں۔</p><a class="more" href="#providers">مزید دیکھیں ←</a></article>
+        <article class="card"><div class="icon blue">📚</div><h3>تعلیم</h3><p>ہر جماعت کے لیے قابل ہوم ٹیوٹر اور آن لائن کلاسز تلاش کریں۔</p><a class="more" href="#providers">مزید دیکھیں ←</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROVIDER LISTING ========== -->
+    <section class="section" id="providers">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">بہترین ماہرین</span><h2>ہمارے تصدیق شدہ ماہرین سے ملیں</h2><p>صحیح ماہر تلاش کرنے کے لیے کیٹیگری اور علاقہ منتخب کریں۔</p></div>
+        <p class="notice">ℹ️ نمونہ ڈیٹا — سرکاری providers.json سے تبدیل کیا جائے گا</p>
+        <form class="filters" action="#providers">
+          <div class="field"><label for="fc">کیٹیگری</label><select id="fc"><option>تمام کیٹیگریز</option><option>گھریلو خدمات</option><option>صحت</option><option>بل اور ٹاپ اپ</option><option>تعلیم</option></select></div>
+          <div class="field"><label for="fa">علاقہ</label><select id="fa"><option>تمام علاقے</option><option>کراچی</option><option>لاہور</option><option>اسلام آباد</option><option>راولپنڈی</option></select></div>
+          <button class="btn btn-primary" type="submit">فلٹر لگائیں</button>
+        </form>
+        <div class="grid-3">
+        <article class="card">
+          <div class="provider-top"><div class="avatar">AK</div><div><h3>احمد خان</h3><span class="badge badge-verified">✓ تصدیق شدہ</span></div></div>
+          <ul class="meta"><li>🛠️ <b>گھریلو خدمات</b></li><li>📍 گلشنِ اقبال، کراچی</li><li><span class="stars">★★★★★</span> <span class="num-latin">4.9</span></li></ul>
+          <div class="price-row"><p class="price"><small>شروعاتی قیمت</small><span class="num-latin">PKR 1,500</span></p><a class="btn btn-outline" href="#profile">پروفائل دیکھیں</a></div>
+        </article>
+        <article class="card">
+          <div class="provider-top"><div class="avatar">FS</div><div><h3>ڈاکٹر فاطمہ شاہ</h3><span class="badge badge-verified">✓ تصدیق شدہ</span></div></div>
+          <ul class="meta"><li>🛠️ <b>صحت</b></li><li>📍 ڈی ایچ اے، لاہور</li><li><span class="stars">★★★★★</span> <span class="num-latin">4.8</span></li></ul>
+          <div class="price-row"><p class="price"><small>شروعاتی قیمت</small><span class="num-latin">PKR 2,500</span></p><a class="btn btn-outline" href="#profile">پروفائل دیکھیں</a></div>
+        </article>
+        <article class="card">
+          <div class="provider-top"><div class="avatar">BR</div><div><h3>بلال رضا</h3><span class="badge badge-verified">✓ تصدیق شدہ</span></div></div>
+          <ul class="meta"><li>🛠️ <b>تعلیم</b></li><li>📍 ایف-10، اسلام آباد</li><li><span class="stars">★★★★★</span> <span class="num-latin">4.7</span></li></ul>
+          <div class="price-row"><p class="price"><small>شروعاتی قیمت</small><span class="num-latin">PKR 3,000</span></p><a class="btn btn-outline" href="#profile">پروفائل دیکھیں</a></div>
+        </article>
+        <article class="card">
+          <div class="provider-top"><div class="avatar">SN</div><div><h3>ثنا نور</h3><span class="badge badge-verified">✓ تصدیق شدہ</span></div></div>
+          <ul class="meta"><li>🛠️ <b>گھریلو خدمات</b></li><li>📍 جوہر ٹاؤن، لاہور</li><li><span class="stars">★★★★★</span> <span class="num-latin">4.9</span></li></ul>
+          <div class="price-row"><p class="price"><small>شروعاتی قیمت</small><span class="num-latin">PKR 1,200</span></p><a class="btn btn-outline" href="#profile">پروفائل دیکھیں</a></div>
+        </article>
+        <article class="card">
+          <div class="provider-top"><div class="avatar">UM</div><div><h3>عثمان ملک</h3><span class="badge badge-verified">✓ تصدیق شدہ</span></div></div>
+          <ul class="meta"><li>🛠️ <b>بل اور ٹاپ اپ</b></li><li>📍 صدر، راولپنڈی</li><li><span class="stars">★★★★★</span> <span class="num-latin">4.6</span></li></ul>
+          <div class="price-row"><p class="price"><small>شروعاتی قیمت</small><span class="num-latin">PKR 200</span></p><a class="btn btn-outline" href="#profile">پروفائل دیکھیں</a></div>
+        </article>
+        <article class="card">
+          <div class="provider-top"><div class="avatar">AH</div><div><h3>عائشہ حسین</h3><span class="badge badge-verified">✓ تصدیق شدہ</span></div></div>
+          <ul class="meta"><li>🛠️ <b>صحت</b></li><li>📍 کلفٹن، کراچی</li><li><span class="stars">★★★★★</span> <span class="num-latin">4.8</span></li></ul>
+          <div class="price-row"><p class="price"><small>شروعاتی قیمت</small><span class="num-latin">PKR 1,800</span></p><a class="btn btn-outline" href="#profile">پروفائل دیکھیں</a></div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROVIDER PROFILE ========== -->
+    <section class="section section-alt" id="profile">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">ماہر کا پروفائل</span><h2>اپنے ماہر کو جانیں</h2></div>
+        <div class="profile">
+          <aside class="card profile-side">
+            <div class="avatar lg">AK</div>
+            <h3>احمد خان</h3>
+            <span class="badge badge-verified">✓ تصدیق شدہ</span>
+            <p style="margin:.75rem 0 1.25rem">مستند الیکٹریشن اور پلمبر</p>
+            <a href="#booking" class="btn btn-primary btn-block">ابھی بک کریں</a>
+          </aside>
+          <div class="card">
+            <div class="stats">
+              <div class="stat"><strong class="num-latin">8 سال</strong><span>تجربہ</span></div>
+              <div class="stat"><strong class="num-latin">1,240</strong><span>مکمل کام</span></div>
+              <div class="stat"><strong><span class="stars">★</span> <span class="num-latin">4.9</span></strong><span>ریٹنگ</span></div>
+            </div>
+            <h3>تعارف</h3><p style="margin-bottom:1.25rem">احمد آٹھ سال کے تجربے کے ساتھ لائسنس یافتہ الیکٹریشن اور پلمبر ہیں۔ وقت کی پابندی، صاف ستھرے کام اور مناسب قیمت کے لیے مشہور ہیں۔</p>
+            <h3>قیمت کی حد</h3><p class="price num-latin" style="margin-bottom:1.25rem">PKR 1,500 – 8,000</p>
+            <h3>خدمات کے علاقے</h3><div class="tags"><span class="tag">گلشنِ اقبال</span><span class="tag">پی ای سی ایچ ایس</span><span class="tag">کلفٹن</span><span class="tag">ڈی ایچ اے</span><span class="tag">نارتھ ناظم آباد</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== BOOKING FORM ========== -->
+    <section class="section" id="booking">
+      <div class="container form-wrap">
+        <div>
+          <span class="eyebrow">سروس بک کریں</span>
+          <h2 style="font-size:clamp(1.8rem,3.5vw,2.4rem);margin-bottom:.75rem">ایک منٹ سے کم میں بکنگ</h2>
+          <p>اپنی تفصیلات درج کریں، ماہر آپ کی بکنگ کی تصدیق کرے گا۔</p>
+          <ol class="steps"><li><span class="num">1</span><p>سروس اور ماہر منتخب کریں</p></li><li><span class="num">2</span><p>تاریخ اور وقت منتخب کریں</p></li><li><span class="num">3</span><p>ماہر سے تصدیق حاصل کریں</p></li></ol>
+        </div>
+        <div class="card">
+          <form class="form-grid" action="#bookings">
+            <div class="field"><label for="name">صارف کا نام</label><input id="name" name="name" type="text" placeholder="مثلاً سارہ علی" required minlength="3" autocomplete="name"></div>
+            <div class="field"><label for="phone">فون نمبر</label><input id="phone" name="phone" type="tel" placeholder="03XX-XXXXXXX" required pattern="03[0-9]{2}-?[0-9]{7}" dir="ltr" autocomplete="tel"></div>
+            <div class="field"><label for="area">علاقہ</label><select id="area" name="area" required><option value="">اپنا علاقہ منتخب کریں</option><option>کراچی</option><option>لاہور</option><option>اسلام آباد</option><option>راولپنڈی</option></select></div>
+            <div class="field"><label for="date">بکنگ کی تاریخ</label><input id="date" name="date" type="date" required min="2026-01-01"></div>
+            <div class="field full"><label for="time">وقت</label><select id="time" name="time" required><option value="">وقت منتخب کریں</option><option>صبح 9 – 11</option><option>صبح 11 – دوپہر 1</option><option>دوپہر 2 – 4</option><option>شام 4 – 6</option></select></div>
+            <div class="field full"><label for="notes">اضافی ہدایات</label><textarea id="notes" name="notes" placeholder="مسئلہ یا کوئی خاص ہدایت لکھیں…" maxlength="500"></textarea></div>
+            <div class="field full"><button class="btn btn-primary btn-block" type="submit">بکنگ کی تصدیق کریں</button></div>
+          </form>
+          <!-- Message design placeholders (not functional without JavaScript) -->
+          <div class="msg msg-success" role="status">✅<div><strong>بکنگ کی درخواست بھیج دی گئی!</strong>ماہر 30 منٹ میں تصدیق کرے گا۔</div></div>
+          <div class="msg msg-error" role="alert">⚠️<div><strong>براہِ کرم اپنی تفصیلات چیک کریں</strong>درست فون نمبر 03XX-XXXXXXX کی شکل میں درج کریں۔</div></div>
+          <p class="preview-label">یہ پیغامات صرف ڈیزائن کی جھلک ہیں — کسی لائیو سسٹم سے منسلک نہیں۔</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MY BOOKINGS ========== -->
+    <section class="section section-alt" id="bookings">
+      <div class="container">
+        <div class="section-head"><span class="eyebrow">ڈیش بورڈ</span><h2>میری بکنگز</h2><p>اپنی ہر بکنگ ایک جگہ دیکھیں۔</p></div>
+        <div class="summary"><div class="card"><span class="status status-pending">زیرِ التوا</span><strong>1</strong></div><div class="card"><span class="status status-confirmed">تصدیق شدہ</span><strong>1</strong></div><div class="card"><span class="status status-completed">مکمل</span><strong>1</strong></div><div class="card"><span class="status status-cancelled">منسوخ</span><strong>1</strong></div></div>
+        <div class="card table-card"><div class="table-scroll">
+          <table><thead><tr><th scope="col">سروس</th><th scope="col">ماہر</th><th scope="col">تاریخ</th><th scope="col">علاقہ</th><th scope="col">اسٹیٹس</th></tr></thead><tbody><tr><td>اے سی مرمت</td><td>احمد خان</td><td>12 دسمبر 2026</td><td>گلشنِ اقبال</td><td><span class="status status-pending">زیرِ التوا</span></td></tr><tr><td>گھر پر ڈاکٹر</td><td>ڈاکٹر فاطمہ شاہ</td><td>10 دسمبر 2026</td><td>ڈی ایچ اے</td><td><span class="status status-confirmed">تصدیق شدہ</span></td></tr><tr><td>ریاضی ٹیوشن</td><td>بلال رضا</td><td>02 دسمبر 2026</td><td>ایف-10</td><td><span class="status status-completed">مکمل</span></td></tr><tr><td>گہری صفائی</td><td>ثنا نور</td><td>28 نومبر 2026</td><td>جوہر ٹاؤن</td><td><span class="status status-cancelled">منسوخ</span></td></tr></tbody></table>
+        </div></div>
+        <p class="notice" style="margin-top:1.5rem">ℹ️ نمونہ ڈیٹا</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a href="#home" class="brand"><span class="brand-mark">س</span>سہولت</a><p>روزمرہ خدمات کے لیے ایک ایپ — پاکستانی گھرانوں کو قابلِ اعتماد اور تصدیق شدہ ماہرین سے جوڑتی ہے۔</p></div>
+      <div><h4>فوری لنکس</h4><ul><li><a href="#home">ہوم</a></li><li><a href="#services">خدمات</a></li><li><a href="#providers">فراہم کنندگان</a></li><li><a href="#bookings">میری بکنگز</a></li></ul></div>
+      <div><h4>خدمات</h4><ul><li><a href="#services">گھریلو خدمات</a></li><li><a href="#services">صحت</a></li><li><a href="#services">بل اور ٹاپ اپ</a></li><li><a href="#services">تعلیم</a></li></ul></div>
+      <div><h4>رابطہ</h4><ul><li>📞 <span class="num-latin">+92 300 0000000</span></li><li>✉️ <span class="num-latin">hello@sahulat.pk</span></li><li>📍 کراچی، پاکستان</li></ul></div>
+    </div>
+    <p class="container copyright">© 2026 سہولت۔ جملہ حقوق محفوظ ہیں۔ فیم ہیک 2026 کے لیے تیار کیا گیا۔</p>
+  </footer>
+</body>
+</html>
